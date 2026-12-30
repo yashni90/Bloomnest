@@ -16,5 +16,13 @@ class ProductDisplay1 : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+        findViewById<android.view.View>(R.id.button15).setOnClickListener { finish() }
+        findViewById<android.view.View>(R.id.button14).setOnClickListener {
+            AppNavigation.addToCart(this, "bouquet1")
+            AppNavigation.open(this, ShoppingCart::class.java)
+        }
+        findViewById<android.view.View>(R.id.button18).setOnClickListener {
+            AppNavigation.open(this, ProductDisplay2::class.java)
+        }
     }
 }
