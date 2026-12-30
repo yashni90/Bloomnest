@@ -16,5 +16,8 @@ class OnboardingScreen1 : AppCompatActivity() {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom)
             insets
         }
+        findViewById<android.view.View>(R.id.button17).setOnClickListener {
+            AppNavigation.open(this, OnboardingScreen2::class.java)
+        }
     }
 }
